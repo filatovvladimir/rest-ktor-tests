@@ -1,1 +1,1 @@
-[{"uid":"8548de719c39cebd","name":"fooBar()","time":{"start":1759681932161,"stop":1759681932945,"duration":784},"status":"passed","severity":"normal"}]
+[{"uid":"225ccc7ff612f754","name":"Checking that a request without parameters returns no body()","time":{"start":1759694578101,"stop":1759694578872,"duration":771},"status":"passed","severity":"normal"},{"uid":"5dceef0be6781cd2","name":"Checking the correctness of the sunrise request()","time":{"start":1759694578101,"stop":1759694578900,"duration":799},"status":"passed","severity":"normal"}]

@@ -1,2 +1,3 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","784","fooBar()","","2025-10-05","passed","2025-10-05","","FooBar","FooBar","fooBar"
+"","771","Checking that a request without parameters returns no body()","","2025-10-05","passed","2025-10-05","","WeatherTests","WeatherTests","Checking that a request without parameters returns no body"
+"","799","Checking the correctness of the sunrise request()","","2025-10-05","passed","2025-10-05","","WeatherTests","WeatherTests","Checking the correctness of the sunrise request"

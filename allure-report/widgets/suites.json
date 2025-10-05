@@ -1,1 +1,1 @@
-{"total":1,"items":[{"uid":"15e1074e1eb842c0b2db5dec91a2c09a","name":"FooBar","statistic":{"failed":0,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":1}}]}
+{"total":1,"items":[{"uid":"8354ce807926ab00162f9bdd05638a27","name":"WeatherTests","statistic":{"failed":0,"broken":0,"skipped":0,"passed":2,"unknown":0,"total":2}}]}
