@@ -1,3 +1,6 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","771","Checking that a request without parameters returns no body()","","2025-10-05","passed","2025-10-05","","WeatherTests","WeatherTests","Checking that a request without parameters returns no body"
-"","799","Checking the correctness of the sunrise request()","","2025-10-05","passed","2025-10-05","","WeatherTests","WeatherTests","Checking the correctness of the sunrise request"
+"","630","Checking that a request without parameters returns no body()","","2025-10-06","passed","2025-10-06","","WeatherTests","WeatherTests","Checking that a request without parameters returns no body"
+"","664","Checking the correctness of the sunrise request()","","2025-10-06","passed","2025-10-06","","WeatherTests","WeatherTests","Checking the correctness of the sunrise request"
+"","731","Checking the possibility to set gender(String) [1] male","","2025-10-06","passed","2025-10-06","","RandomUserTests","RandomUserTests","Checking the possibility to set gender"
+"","730","Checking the possibility to set the number of generated users()","","2025-10-06","passed","2025-10-06","","RandomUserTests","RandomUserTests","Checking the possibility to set the number of generated users"
+"","731","Checking the possibility to set gender(String) [2] female","","2025-10-06","passed","2025-10-06","","RandomUserTests","RandomUserTests","Checking the possibility to set gender"

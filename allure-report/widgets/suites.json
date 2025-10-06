@@ -1,1 +1,1 @@
-{"total":1,"items":[{"uid":"8354ce807926ab00162f9bdd05638a27","name":"WeatherTests","statistic":{"failed":0,"broken":0,"skipped":0,"passed":2,"unknown":0,"total":2}}]}
+{"total":2,"items":[{"uid":"6d118ebceb1ca0befacc32186738d8a7","name":"RandomUserTests","statistic":{"failed":0,"broken":0,"skipped":0,"passed":3,"unknown":0,"total":3}},{"uid":"8354ce807926ab00162f9bdd05638a27","name":"WeatherTests","statistic":{"failed":0,"broken":0,"skipped":0,"passed":2,"unknown":0,"total":2}}]}
