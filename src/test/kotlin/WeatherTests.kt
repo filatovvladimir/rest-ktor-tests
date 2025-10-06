@@ -9,7 +9,7 @@ import kotlinx.coroutines.runBlocking
 import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.parallel.Execution
 import org.junit.jupiter.api.parallel.ExecutionMode
-import rest.client.HttpClientFactory
+import rest.client.AuthAwareHttpClientFactory
 import rest.config.ServicesConfig
 import rest.dto.weather.WeatherData
 import verifire.Verifier
@@ -34,7 +34,7 @@ class WeatherTests {
             val url = ServicesConfig.WeatherService.url
             context.parameter("url", url)
             return@step runBlocking {
-                val response = HttpClientFactory()
+                val response = AuthAwareHttpClientFactory()
                     .createClient()
                     .use { client ->
                         client.get(url) {
@@ -69,7 +69,7 @@ class WeatherTests {
             val url = ServicesConfig.WeatherService.url
             context.parameter("url", url)
             runBlocking {
-                HttpClientFactory()
+                AuthAwareHttpClientFactory()
                     .createClient()
                     .use { client ->
                         client.get(url)
