@@ -10,7 +10,7 @@ import org.junit.jupiter.api.parallel.Execution
 import org.junit.jupiter.api.parallel.ExecutionMode
 import org.junit.jupiter.params.ParameterizedTest
 import org.junit.jupiter.params.provider.ValueSource
-import rest.client.HttpClientFactory
+import rest.client.AuthAwareHttpClientFactory
 import rest.config.ServicesConfig
 import rest.dto.randomuser.RandomUser
 
@@ -28,7 +28,7 @@ class RandomUserTests {
             context.parameter("url", url)
             context.parameter("gender", gender)
             runBlocking {
-                HttpClientFactory()
+                AuthAwareHttpClientFactory()
                     .createClient()
                     .use { client ->
                         client.get(url) {
@@ -61,7 +61,7 @@ class RandomUserTests {
             context.parameter("randomNumber", randomNumber)
 
             runBlocking {
-                HttpClientFactory()
+                AuthAwareHttpClientFactory()
                     .createClient()
                     .use { client ->
                         client.get(url) {
